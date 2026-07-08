@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+
+config.json
+
+.env
+
+.idea/
+.vscode/
+
+posts/*.txt
